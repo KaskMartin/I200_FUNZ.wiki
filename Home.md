@@ -1,5 +1,0 @@
-Arutelu:
-tere
-
-
-Nananana Batman
