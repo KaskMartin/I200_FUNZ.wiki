@@ -1,5 +1,3 @@
-# Java projekt:
-
 ## Idee:
 
 Teha lihtne mäng. 
@@ -20,4 +18,4 @@ Toiduainete valikuline püüdmine, kaks mängijat korraga ühel ekraanil/klaviat
 
 ## Tiim:
 
-Mina (Martin Kask); Kersti Müller - ruumi veel ühele huvilisele
+Martin Kask; Kersti Miller, Aet Udusaar
