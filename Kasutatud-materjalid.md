@@ -9,3 +9,5 @@ Muu:
 http://www.abeautifulsite.net/java-game-programming-for-beginners/
 
 http://gamedevelopment.tutsplus.com/tutorials/introduction-to-javafx-for-game-development--cms-23835
+
+http://www.javacodegeeks.com/2012/05/javafx-2-gametutorial-part-2.html
