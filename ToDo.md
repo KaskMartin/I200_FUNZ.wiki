@@ -11,6 +11,8 @@
 
 
 # Martin
+startTheGame()
 * Mängu mootor 
 
 # Aet
+Kirjutab meetodi showHighScores()
