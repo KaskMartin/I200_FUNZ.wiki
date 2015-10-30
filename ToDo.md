@@ -12,7 +12,17 @@
 
 # Martin
 startTheGame()
-* Mängu mootor 
+* Mängu mootor:
+// tee erinevad toidud mida visata
+
+// vali milline toit visata
+
+// viska uus toit 
+
+// kontrolli millal toit kukub maha
+
+// kontrolli millal toit puuduta korvi
+
 
 # Aet
 Kirjutab meetodi showHighScores()
