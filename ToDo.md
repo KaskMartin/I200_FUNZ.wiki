@@ -1,3 +1,7 @@
-Kersti: menüü game classi
+# Kersti
+* Kirjutab menüü game classi
 
-Martin: Mängu mootor
+# Martin: 
+* Mängu mootor 
+
+# Aet:
