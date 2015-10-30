@@ -1,7 +1,12 @@
 # Kersti
-* Kirjutab menüü game classi
+* Kirjutab menüü game classi 
+-> Start Game -> run method startTheGame()
+-> Highscores -> run method showHighScores()
+-> Settings (praegu ei tee midagi)
+-> Exit (promt to close)
 
-# Martin: 
+
+# Martin
 * Mängu mootor 
 
-# Aet:
+# Aet
