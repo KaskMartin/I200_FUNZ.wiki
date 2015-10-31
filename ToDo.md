@@ -12,7 +12,12 @@
 
 # Martin
 startTheGame()
-* Mängu mootor:
+
+theGame:
+// kuula kui kasutaja vajutab klahve
+
+// liiguta korviga kasutajat
+
 // tee erinevad toidud mida visata
 
 // vali milline toit visata
