@@ -31,3 +31,5 @@ theGame:
 
 # Aet
 Kirjutab meetodi showHighScores()
+
+Kirjuta meetod addNewHighScore()
