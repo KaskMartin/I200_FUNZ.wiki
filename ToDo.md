@@ -33,3 +33,11 @@ theGame:
 Kirjutab meetodi showHighScores()
 
 Kirjuta meetod addNewHighScore()
+
+// Read name and score to file
+
+// Find high score
+
+// Show high scores list
+
+
