@@ -1,43 +1,28 @@
 # Kersti
-* Kirjutab menüü game classi 
-
--> Start Game -> run method startTheGame()
-
+MENÜÜ:
 -> Highscores -> run method showHighScores()
-
--> Settings (praegu ei tee midagi)
-
--> Exit (promt to close)
-
+-> Settings -> button ("Nuppude muutmine") 
+Defaults:
+    String user1KeyLeft = "LEFT";
+    String user1KeyRight = "RIGHT";
+    String user2KeyLeft = "A";
+    String user2KeyRight = "D";
+-> Exit (promt to close) -> shut down the program!
+Pildid: 
+3-4 useri pilti
+porgand, õun, mingid marjad, arbuus, apelsin
+hamburger, friikad, hotdog, pizza, cola
+Maastik (vt. maapind.png)
+Taust (pilved + taevas?)
 
 # Martin
-startTheGame()
-
 theGame:
-// kuula kui kasutaja vajutab klahve
-
-// liiguta korviga kasutajat
-
-// tee erinevad toidud mida visata
-
-// vali milline toit visata
-
-// viska uus toit 
-
-// kontrolli millal toit kukub maha
-
-// kontrolli millal toit puuduta korvi
-
+Tekita vastav arv toite ja lisa need foodListi
++ teine user
+Game over -> tingimus -> InsertHighScore
+tee collision boxid kõikidele piltidele, kui need valmis on
 
 # Aet
-Kirjutab meetodi showHighScores()
-
-Kirjuta meetod addNewHighScore()
-
-// Read name and score to file
-
-// Find high score
-
-// Show high scores list
+Scene highskooride näitamiseks
 
 
