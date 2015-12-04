@@ -7,11 +7,11 @@
 *     String user1KeyRight = "RIGHT";
 *     String user2KeyLeft = "A";
 *     String user2KeyRight = "D";
-* -> Exit (promt to close) -> shut down the program!
-* Pildid: 
-* 3-4 useri pilti
-* porgand, õun, mingid marjad, arbuus, apelsin
-* hamburger, friikad, hotdog, pizza, cola
+___*** -> Exit (promt to close) -> shut down the program!**___
+___*** Pildid: **___
+___*** 3-4 useri pilti**___
+___*** porgand, õun, mingid marjad, arbuus, apelsin**___
+___*** hamburger, friikad, hotdog, pizza, cola**___
 * Maastik (vt. maapind.png)
 * Taust (pilved + taevas?)
 
