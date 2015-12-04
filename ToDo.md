@@ -16,6 +16,16 @@ ___*** hamburger, friikad, hotdog, pizza, cola**___
 * Maastik (vt. maapind.png)
 * Taust (pilved + taevas?)
 
+edetabel.java - salvestab skoore ja edastab selle. 
+try {
+fileOutputSteream = new FileOuputStream("edetabel")
+object outputstream??
+write object (this);
+close();
+
+
+
+
 # Martin
 theGame:
 Tekita vastav arv toite ja lisa need foodListi
