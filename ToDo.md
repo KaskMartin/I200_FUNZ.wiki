@@ -7,6 +7,7 @@
 *     String user1KeyRight = "RIGHT";
 *     String user2KeyLeft = "A";
 *     String user2KeyRight = "D";
+
 ___*** -> Exit (promt to close) -> shut down the program!**___
 ___*** Pildid: **___
 ___*** 3-4 useri pilti**___
