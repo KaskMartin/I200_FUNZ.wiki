@@ -17,3 +17,8 @@ http://www.javacodegeeks.com/2012/05/javafx-2-gametutorial-part-2.html
 https://yfain.github.io/Java4Kids/#_introduction_to_gui_with_javafx
 
 http://www.java2s.com/Code/Java/JavaFX/RadioButtonselectedTogglePropertyListener.htm
+
+http://forum.codecall.net/topic/50071-making-a-simple-high-score-system/
+
+Raamatud:
+Wallace Jackson "Beginning Java 8 Games Development"
