@@ -20,5 +20,8 @@ http://www.java2s.com/Code/Java/JavaFX/RadioButtonselectedTogglePropertyListener
 
 http://forum.codecall.net/topic/50071-making-a-simple-high-score-system/
 
+Sydama ja sydame pudeli kujutis:
+http://game-icons.net/
+
 Raamatud:
 Wallace Jackson "Beginning Java 8 Games Development"
