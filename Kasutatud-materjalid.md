@@ -18,6 +18,8 @@ https://yfain.github.io/Java4Kids/#_introduction_to_gui_with_javafx
 
 http://www.java2s.com/Code/Java/JavaFX/RadioButtonselectedTogglePropertyListener.htm
 
+http://www.coderanch.com/t/380467/java/java/Convert-ListArray-string-array
+
 http://forum.codecall.net/topic/50071-making-a-simple-high-score-system/
 
 Sydama ja sydame pudeli kujutis:
